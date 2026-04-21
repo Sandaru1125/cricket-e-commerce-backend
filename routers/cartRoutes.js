@@ -4,7 +4,7 @@ import {
   addToCart,
   removeFromCart,
   clearCart,
-} from "../controllers/cartController.js";
+} from "../controller/cartController.js";
 
 import { protect } from "../middleware/authMiddleware.js";
 

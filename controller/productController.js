@@ -3,7 +3,7 @@ import Product from "../models/Product.js";
 // Create Product
 export const createProduct = async (req, res) => {
   try {
-    const { name, price, description, category, stock } = req.body;
+    const { name, price, description, category, stock, image } = req.body;
 
     const product = await Product.create({
       name,
@@ -11,6 +11,7 @@ export const createProduct = async (req, res) => {
       description,
       category,
       stock,
+      image,
       vendor: req.user._id,
     });
 

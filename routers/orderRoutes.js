@@ -4,7 +4,7 @@ import {
   getUserOrders,
   getAllOrders,
   updateOrderStatus,
-} from "../controllers/orderController.js";
+} from "../controller/orderController.js";
 
 import { protect } from "../middleware/authMiddleware.js";
 import { isAdmin } from "../middleware/roleMiddleware.js";
